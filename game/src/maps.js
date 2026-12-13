@@ -1,0 +1,51 @@
+// Three campaign islands: terrain layouts, spawns, objectives and tide speed.
+export const MAPS = [
+  {
+    name: 'Isle 1 · First Light', tideEvery: 3,
+    objective: 'Defeat every Storm Spirit before the tide takes the isle.',
+    rows: [
+      '~~........~',
+      '~..R..K...~',
+      '..H....R...',
+      '.L...##....',
+      '....K...H..',
+      '..R....R.~.',
+      '~...~~...~~',
+      '~~.......~~',
+    ],
+    keepers: [['wick', 2, 2], ['signal', 2, 4], ['bell', 3, 3], ['net', 2, 5]],
+    spirits: [['gust', 8, 2], ['volt', 9, 1], ['reef', 8, 4], ['gust', 9, 5], ['gust', 7, 6]],
+  },
+  {
+    name: 'Isle 2 · Reef of Bells', tideEvery: 3,
+    objective: 'Break the storm line. Watch the Breaker wave telegraph!',
+    rows: [
+      '~..R...R..~',
+      '..K..H...R.',
+      '.R...~~....',
+      '...##.L.##.',
+      '..H..~~..K.',
+      '.K...R...R.',
+      '~..R....H.~',
+      '~~...~~..~~',
+    ],
+    keepers: [['wick', 1, 1], ['signal', 1, 3], ['bell', 2, 5], ['net', 1, 6]],
+    spirits: [['reef', 6, 1], ['gust', 8, 1], ['volt', 9, 2], ['reef', 8, 4], ['breaker', 9, 5], ['gust', 7, 6]],
+  },
+  {
+    name: 'Isle 3 · Storm Crown', tideEvery: 2,
+    objective: 'Last lighthouse. The tide rises fast — finish it quickly.',
+    rows: [
+      '~.H..~~..H~',
+      '..R..##..R.',
+      '.K...L...K.',
+      '..~~...~~..',
+      '.H..R.R..H.',
+      '...K...K...',
+      '~..~~.~~..~',
+      '~~.......~~',
+    ],
+    keepers: [['wick', 1, 2], ['signal', 2, 4], ['bell', 1, 5], ['net', 2, 6]],
+    spirits: [['volt', 9, 1], ['gust', 6, 2], ['breaker', 8, 3], ['reef', 7, 4], ['volt', 9, 5], ['reef', 6, 5], ['gust', 8, 6]],
+  },
+];
